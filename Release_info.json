@@ -1,6 +1,6 @@
 {
   "latest_version": "8.5.5.0",
-  "release_notes": "Changes: - Removed XLOOKUP from the B2B sheet and replaced it with INDEX formula logic. - Fixed highlighting issues in the Sales sheet. ",
+  "release_notes": "Changes:\n- Removed XLOOKUP from the B2B sheet and replaced it with INDEX formula logic.\n- Fixed highlighting issues in the Sales sheet. (08-12-2026)",
   "msix_download_url": "https://github.com/TacticsPro/Office_Tools_Ultimate_Releases/releases/latest/download/Office_Tools_Ultimate_8.5.5.0_x64.msix",
   "msix_sha256": "5f8965e56247e051ffc6d402fac21841b2e5b2cdbc962815da322419145575fe",
   "msi_download_url": "https://github.com/TacticsPro/Office_Tools_Ultimate_Releases/releases/latest/download/Office_Tools_Ultimate_8.5.5.0_x64.msi",
