@@ -1,9 +1,9 @@
 {
-  "latest_version": "8.5.5.0",
-  "release_notes": "Changes:\n- Removed XLOOKUP from the B2B sheet and replaced it with INDEX formula logic.\n- Fixed highlighting issues in the Sales sheet. (08-12-2026)",
-  "msix_download_url": "https://github.com/TacticsPro/Office_Tools_Ultimate_Releases/releases/latest/download/Office_Tools_Ultimate_8.5.5.0_x64.msix",
-  "msix_sha256": "5f8965e56247e051ffc6d402fac21841b2e5b2cdbc962815da322419145575fe",
-  "msi_download_url": "https://github.com/TacticsPro/Office_Tools_Ultimate_Releases/releases/latest/download/Office_Tools_Ultimate_8.5.5.0_x64.msi",
-  "msi_sha256": "2407e63af06c4c71693a40f0399965a7c6e7ce890c3ab79d8b8d30a6c42dd88b",
+  "latest_version": "8.5.5.1",
+  "release_notes": "Changes: • Fixed issue related Highlight in List sheet for #NA values in both Purchase and Sales. (10-12-2026) ",
+  "msix_download_url": "https://github.com/TacticsPro/Office_Tools_Ultimate_Releases/releases/latest/download/Office_Tools_Ultimate_8.5.5.1_x64.msix",
+  "msix_sha256": "6fde6dd195cf05706e4e5da5a1cc2a4a9ae03e0ecf5be54dcf657ebf8ff43b50",
+  "msi_download_url": "https://github.com/TacticsPro/Office_Tools_Ultimate_Releases/releases/latest/download/Office_Tools_Ultimate_8.5.5.1_x64.msi",
+  "msi_sha256": "3b20fe9878ff06d187310392be2eadd718e0947dd99a466842ddf99597a12a35",
   "min_version": "8.5.3.0"
 }
